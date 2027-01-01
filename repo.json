@@ -87,6 +87,16 @@
    "app": "com.tencent.xin",
    "file": "packages/my.source.wechatvoiceforward-2.0.json",
    "sha256": "31cecccc075282401a8dad4622bfe101c56f970f1654a97358d6f9913f3377bc"
+  },
+  {
+   "id": "com.yangjiii.island",
+   "name": "灵动岛通知 · Notisland",
+   "version": "1.0-zh2",
+   "author": "YangJiiii · 007over汉化",
+   "description": "★推荐 · 通知显示在灵动岛上，用灵动岛自身元素绘制：左侧图标、右侧应用名，展开时显示标题和内容。点按打开通知。搬运自 007over汉化合集。",
+   "section": "SpringBoard",
+   "file": "packages/com.yangjiii.island-1.0-zh2.json",
+   "sha256": "c579f1c45e21ac72e58b5ffa911b8cbb1294794855ac57675f47dfd4727eafe0"
   }
  ]
 }
