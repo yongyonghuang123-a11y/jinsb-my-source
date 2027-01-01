@@ -20,3 +20,4 @@
 - `repo.json` 是 jinsb 源清单，`packages/` 下是各插件文件，校验和与原源一致。
 - 原源的图标为二进制图片，未搬运，清单中的 icon 字段已移除，插件功能不受影响。
 - 源地址：https://yongyonghuang123-a11y.github.io/jinsb-my-source/ ，在 jinsb「源」里添加即可。
+- **双卡胶囊 · DuoBar** 1.2.4-zh7（SpringBoard）：状态栏胶囊显示电量、双卡信号与网络类型。基于 007over汉化合集 1.2.4-zh6 修复：VPN 变绿改为内置检测（旧版只镜像 VPNIndicator 的绿色、且开关 VPN 不触发重绘，开/关 VPN 颜色都不变），无需再装 VPNIndicator，作者 Lober26。
