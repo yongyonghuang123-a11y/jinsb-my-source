@@ -1,6 +1,6 @@
 {
- "name": "Q",
- "description": "jinsb 插件源私有备份，搬运自 QQ127 的源 https://qq127.github.io/jinsb-my-source/（2027-01-01），插件作者 QQ127。",
+ "name": "勇哥的 jinsb 源",
+ "description": "勇哥自己的 jinsb 插件源，插件搬运自 QQ127 的源 https://qq127.github.io/jinsb-my-source/（2027-01-01），插件作者 QQ127。",
  "packages": [
   {
    "id": "my.source.wechatantirevoke",

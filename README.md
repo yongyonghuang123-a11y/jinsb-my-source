@@ -1,4 +1,4 @@
-# jinsb-my-source（私有备份）
+# jinsb-my-source（勇哥的 jinsb 插件源）
 
 搬运自 QQ127 的 jinsb 插件源 https://qq127.github.io/jinsb-my-source/ ，2027-01-01 搬运，插件作者为 QQ127，源说明为“可以随便改”。
 
@@ -17,4 +17,4 @@
 
 - `repo.json` 是 jinsb 源清单，`packages/` 下是各插件文件，校验和与原源一致。
 - 原源的图标为二进制图片，未搬运，清单中的 icon 字段已移除，插件功能不受影响。
-- 本仓库为私有备份，jinsb 无法直接读取私有库作为源地址；实际添加源时仍使用原公开地址，或将本仓库内容发布到可公开访问的静态托管后再添加。
+- 源地址：https://yongyonghuang123-a11y.github.io/jinsb-my-source/ ，在 jinsb「源」里添加即可。
