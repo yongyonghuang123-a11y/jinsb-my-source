@@ -1,0 +1,26 @@
+{
+ "id": "my.source.hello",
+ "name": "我的第一个插件",
+ "version": "1.0",
+ "author": "me",
+ "description": "一个最小的示例，拿来改。",
+ "section": "Examples",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "alpha",
+   "title": "名字透明度",
+   "kind": "slider",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "step": 1
+  }
+ ],
+ "script": "// 我的第一个插件 —— 最小示例，改成你自己的就行\nlog(\"hello\", device.model, \"iOS\", device.system);\n\nhook(\"SBIconView\", \"setIconLabelAlpha:\", (self, orig, alpha) => {\n  orig(pref(\"enabled\") ? alpha * Number(pref(\"alpha\")) / 100 : alpha);\n});\n"
+}

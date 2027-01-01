@@ -1,0 +1,27 @@
+{
+ "id": "my.source.mytest",
+ "name": "我的测试插件",
+ "version": "1.0",
+ "author": "me",
+ "description": "只打日志、不改 App，方便反复试。bundle id 例子：com.tencent.xin 微信，com.ss.iphone.ugc.Aweme 抖音，com.tencent.mqq QQ",
+ "section": "Examples",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "bundle",
+   "title": "目标 App 的 bundle id",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "kind": "note",
+   "title": "改完 tweak.js 后，在源里下拉刷新，再回到插件页开启。"
+  }
+ ],
+ "script": "// 我的测试插件 —— 只打日志，不会改 App\nlog(\"my test tweak start, bundle =\", pref(\"bundle\"), \"switched =\", pref(\"enabled\"));\nonSwitch(on => log(\"my test switched\", on));\n"
+}
