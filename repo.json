@@ -107,6 +107,16 @@
    "section": "SpringBoard",
    "file": "packages/local.duobar.capsule.dualsim-1.2.4-zh10.json",
    "sha256": "7016d128c1d3cea30122e3452086f144fa41393544f5367c064e0c3ae981c2e4"
+  },
+  {
+   "id": "com.leoyu.icondance",
+   "name": "蔡徐坤跳舞",
+   "version": "2.0.1",
+   "author": "Leo 大王",
+   "description": "桌面三指双击，72 个 App 图标拼成火柴人跳鸡你太美篮球舞（420 帧/16.8 秒），跳完自动恢复。搬运自 Leo 大王的源。",
+   "section": "SpringBoard",
+   "file": "packages/com.leoyu.icondance-2.0.1.json",
+   "sha256": "9ff58e8469ca9c4ff7a509cb0795fa8d5d0b6970f6855cb276dc4b9e05e7ac1c"
   }
  ]
 }
