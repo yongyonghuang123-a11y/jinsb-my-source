@@ -101,12 +101,12 @@
   {
    "id": "local.duobar.capsule.dualsim",
    "name": "双卡胶囊 · DuoBar",
-   "version": "1.2.4-zh7",
+   "version": "1.2.4-zh8",
    "author": "Lober26 · 007over汉化",
-   "description": "★推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示、电量变色联动（装 Battery Mood 才变色）。）【zh7 修复】VPN 变绿改为内置检测：旧版只镜像 VPNIndicator 染的绿色、且开关 VPN 不触发重绘，导致开/关 VPN 颜色都不变；现在无需装 VPNIndicator，VPN 连接时网络文字/Wi-Fi 图标约 1 秒内变绿，断开自动恢复，可在设置里关闭此功能。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+   "description": "★推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示、电量变色联动（装 Battery Mood 才变色）。）【zh7 修复】VPN 变绿改为内置检测：旧版只镜像 VPNIndicator 染的绿色、且开关 VPN 不触发重绘，导致开/关 VPN 颜色都不变；现在无需装 VPNIndicator，VPN 连接时网络文字/Wi-Fi 图标约 1 秒内变绿，断开自动恢复，可在设置里关闭此功能。（同类「DuoBar 状态栏」6 选 1，勿同时启用）【zh8 修复】5GA 网络下胶囊显示一横杠：系统新增的 5GA 数据类型编号（14 起）旧版不认识、原生徽标又没抓到，现映射为 5Gᴬ 并放宽徽标抓取范围。",
    "section": "SpringBoard",
-   "file": "packages/local.duobar.capsule.dualsim-1.2.4-zh7.json",
-   "sha256": "1e843bed49dd751c2098224898c84e7b1035a74ea5e22c9d8f75fdbe0d500800"
+   "file": "packages/local.duobar.capsule.dualsim-1.2.4-zh8.json",
+   "sha256": "ec266b62377d7bb4d69873bf7c97255606c6c9b2e38797f14f7a1f4de29d156b"
   }
  ]
 }
